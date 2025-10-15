@@ -1,0 +1,508 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#"
+     xml:base="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Attribute -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Attribute">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Properties"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#BakedPizza -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#BakedPizza">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Pizza"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Bulkogi -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Bulkogi">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Toppings"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Cheese -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Cheese">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Type"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Cheese_non_vegan -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Cheese_non_vegan">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Cheese"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Cheese_vegan -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Cheese_vegan">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Cheese"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#CheesedPizza -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#CheesedPizza">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Pizza"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Data -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Data"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Dough -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Dough">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Type"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#DryMix -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#DryMix">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Ingredients_fine"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Flour -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Flour">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Ingredients_fine"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Format -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Format">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Data"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Ham -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Ham">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Toppings"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Herbs -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Herbs">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#ingredients_chopped"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Ingredients_fine -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Ingredients_fine">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Type"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#InsertedPizza -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#InsertedPizza">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Pizza"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#KneadedDough -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#KneadedDough">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Dough"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Oil -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Oil">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#ingredients_liquid"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Oven -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Oven">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Type"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Oven_cold -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Oven_cold">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Oven"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Pineapple -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Pineapple">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Toppings"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Pizza -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Pizza">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Type"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#PizzaBase -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#PizzaBase">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Pizza"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Plates -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Plates">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Type"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#PreHeatedOven -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#PreHeatedOven">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Oven"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Properties -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Properties"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#ReadyPizza -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#ReadyPizza">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Pizza"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#ReadyToBakePizza -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#ReadyToBakePizza">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Pizza"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#RisenDough -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#RisenDough">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Dough"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Salt -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Salt">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Ingredients_fine"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Sauce -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Sauce">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Type"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#SaucedPizzaBase -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#SaucedPizzaBase">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Pizza"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#ServedPizza -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#ServedPizza">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Pizza"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#SlicedPizza -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#SlicedPizza">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Pizza"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#TomatoSauce -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#TomatoSauce">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Sauce"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Tomatoes -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Tomatoes">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#ingredients_chopped"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Tool -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Tool"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Toppings -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Toppings">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Type"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Type -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Type">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Data"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Water -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Water">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#ingredients_liquid"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Yeast -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Yeast">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Ingredients_fine"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#add_cheese -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#add_cheese">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Tool"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#add_sauce -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#add_sauce">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Tool"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#add_toppings -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#add_toppings">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Tool"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#add_water_and_knead -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#add_water_and_knead">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Tool"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#bake_pizza -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#bake_pizza">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Tool"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#cold -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#cold">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Attribute"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#done -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#done">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Attribute"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#in_progress -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#in_progress">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Attribute"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#ingredients_chopped -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#ingredients_chopped">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Type"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#ingredients_liquid -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#ingredients_liquid">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Type"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#insert_pizza_in_oven -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#insert_pizza_in_oven">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Tool"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#let_dough_rise -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#let_dough_rise">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Tool"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#mix_dry_ingredients -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#mix_dry_ingredients">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Tool"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#preheat_oven -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#preheat_oven">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Tool"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#prepare_sauce -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#prepare_sauce">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Tool"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#roll_dough -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#roll_dough">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Tool"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#serve_pizza -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#serve_pizza">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Tool"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#slice_pizza -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#slice_pizza">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Tool"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#takeout_pizza -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#takeout_pizza">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Tool"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#warm -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#warm">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#Attribute"/>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

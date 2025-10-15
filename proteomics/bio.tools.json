@@ -1,0 +1,987 @@
+{
+  "functions": [
+    {
+      "outputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3655",
+            "http://edamontology.org/format_3475"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0945"
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3244",
+            "http://edamontology.org/format_3654",
+            "http://edamontology.org/format_3651",
+            "http://edamontology.org/format_3712"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0943"
+          ]
+        }
+      ],
+      "taxonomyOperations": [
+        "http://edamontology.org/operation_3646",
+        "http://edamontology.org/operation_3801"
+      ],
+      "label": "MSFragger",
+      "id": "msfragger"
+    },
+    {
+      "outputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3244"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_2536"
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3245"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_2536"
+          ]
+        }
+      ],
+      "taxonomyOperations": [
+        "http://edamontology.org/operation_3695"
+      ],
+      "label": "ExfilMS",
+      "id": "exfilms"
+    },
+    {
+      "outputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_2330"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_1381"
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_1929"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_2976"
+          ]
+        }
+      ],
+      "taxonomyOperations": [
+        "http://edamontology.org/operation_0292"
+      ],
+      "label": "align-cli",
+      "id": "align-cli"
+    },
+    {
+      "outputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3244"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0943"
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3244"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0943"
+          ]
+        },
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3247"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0945"
+          ]
+        }
+      ],
+      "taxonomyOperations": [
+        "http://edamontology.org/operation_3627"
+      ],
+      "label": "mzRecal",
+      "id": "mzrecal"
+    },
+    {
+      "outputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3752"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_2048"
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_1929"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_2976"
+          ]
+        }
+      ],
+      "taxonomyOperations": [
+        "http://edamontology.org/operation_2423"
+      ],
+      "label": "PHIEmbed",
+      "id": "phiembed"
+    },
+    {
+      "outputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_1929"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0863"
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_1929"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0863"
+          ]
+        }
+      ],
+      "taxonomyOperations": [
+        "http://edamontology.org/operation_0492"
+      ],
+      "label": "MAFFT (EBI)",
+      "id": "mafft_ebi"
+    },
+    {
+      "outputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3655"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0945"
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3711"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0945"
+          ]
+        }
+      ],
+      "taxonomyOperations": [
+        "http://edamontology.org/operation_3267"
+      ],
+      "label": "Tandem2XML",
+      "id": "tandem2xml"
+    },
+    {
+      "outputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3711",
+            "http://edamontology.org/format_3247"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0945"
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3652",
+            "http://edamontology.org/format_3653",
+            "http://edamontology.org/format_3654",
+            "http://edamontology.org/format_3834",
+            "http://edamontology.org/format_3651",
+            "http://edamontology.org/format_3711",
+            "http://edamontology.org/format_3244"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0943"
+          ]
+        },
+        {
+          "format_1915": [
+            "http://edamontology.org/format_1929"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0850"
+          ]
+        }
+      ],
+      "taxonomyOperations": [
+        "http://edamontology.org/operation_3647",
+        "http://edamontology.org/operation_3645",
+        "http://edamontology.org/operation_3631",
+        "http://edamontology.org/operation_3646",
+        "http://edamontology.org/operation_3767"
+      ],
+      "label": "XTandem",
+      "id": "xtandem"
+    },
+    {
+      "outputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_2332",
+            "http://edamontology.org/format_3747",
+            "http://edamontology.org/format_2331",
+            "http://edamontology.org/format_3468"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0945"
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3655",
+            "http://edamontology.org/format_2331"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0945"
+          ]
+        }
+      ],
+      "taxonomyOperations": [
+        "http://edamontology.org/operation_3664",
+        "http://edamontology.org/operation_3767",
+        "http://edamontology.org/operation_3648",
+        "http://edamontology.org/operation_3644",
+        "http://edamontology.org/operation_3695"
+      ],
+      "label": "ProteinProphet",
+      "id": "proteinprophet"
+    },
+    {
+      "outputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3655",
+            "http://edamontology.org/format_2331"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0945"
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3655",
+            "http://edamontology.org/format_2331"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0945"
+          ]
+        }
+      ],
+      "taxonomyOperations": [
+        "http://edamontology.org/operation_3664",
+        "http://edamontology.org/operation_3675",
+        "http://edamontology.org/operation_3631",
+        "http://edamontology.org/operation_3649"
+      ],
+      "label": "PeptideProphet",
+      "id": "peptideprophet"
+    },
+    {
+      "outputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3655",
+            "http://edamontology.org/format_3247",
+            "http://edamontology.org/format_3475"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0945"
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3244",
+            "http://edamontology.org/format_3654",
+            "http://edamontology.org/format_3651"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0943"
+          ]
+        },
+        {
+          "format_1915": [
+            "http://edamontology.org/format_1929"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_2976"
+          ]
+        }
+      ],
+      "taxonomyOperations": [
+        "http://edamontology.org/operation_3646"
+      ],
+      "label": "Comet",
+      "id": "comet"
+    },
+    {
+      "outputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3603",
+            "http://edamontology.org/format_3604"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_3272"
+          ]
+        },
+        {
+          "format_1915": [
+            "http://edamontology.org/format_1991",
+            "http://edamontology.org/format_1912",
+            "http://edamontology.org/format_1910"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_2855"
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3651"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_2536"
+          ]
+        }
+      ],
+      "taxonomyOperations": [
+        "http://edamontology.org/operation_2424",
+        "http://edamontology.org/operation_0567"
+      ],
+      "label": "compareMS2",
+      "id": "comparems2"
+    },
+    {
+      "outputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_2331"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_2884"
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3712"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0943"
+          ]
+        },
+        {
+          "format_1915": [
+            "http://edamontology.org/format_1929"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_2976"
+          ]
+        }
+      ],
+      "taxonomyOperations": [
+        "http://edamontology.org/operation_3631",
+        "http://edamontology.org/operation_3630",
+        "http://edamontology.org/operation_0337"
+      ],
+      "label": "ProteomicsQC",
+      "id": "proteomicsqc"
+    },
+    {
+      "outputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3247",
+            "http://edamontology.org/format_3475"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0945"
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3244",
+            "http://edamontology.org/format_3651"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0943"
+          ]
+        },
+        {
+          "format_1915": [
+            "http://edamontology.org/format_1929"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_2976"
+          ]
+        }
+      ],
+      "taxonomyOperations": [
+        "http://edamontology.org/operation_3646",
+        "http://edamontology.org/operation_3767",
+        "http://edamontology.org/operation_3645",
+        "http://edamontology.org/operation_3755"
+      ],
+      "label": "MS Amanda",
+      "id": "ms_amanda"
+    },
+    {
+      "outputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3752"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_3914"
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3710",
+            "http://edamontology.org/format_3712",
+            "http://edamontology.org/format_3244"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_2536"
+          ]
+        }
+      ],
+      "taxonomyOperations": [
+        "http://edamontology.org/operation_3635"
+      ],
+      "label": "PReMiS",
+      "id": "PReMiS"
+    },
+    {
+      "outputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3752"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_1772"
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_1929"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_2976"
+          ]
+        }
+      ],
+      "taxonomyOperations": [
+        "http://edamontology.org/operation_2489",
+        "http://edamontology.org/operation_0417",
+        "http://edamontology.org/operation_0418"
+      ],
+      "label": "LSPpred",
+      "id": "lsppred"
+    },
+    {
+      "outputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_2330"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_2526"
+          ]
+        },
+        {
+          "format_1915": [
+            "http://edamontology.org/format_2331"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_2526"
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_2332"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_2353"
+          ]
+        },
+        {
+          "format_1915": [
+            "http://edamontology.org/format_2330"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_2091"
+          ]
+        },
+        {
+          "format_1915": [
+            "http://edamontology.org/format_2330"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0976"
+          ]
+        },
+        {
+          "format_1915": [
+            "http://edamontology.org/format_2330"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_2007"
+          ]
+        },
+        {
+          "format_1915": [
+            "http://edamontology.org/format_2330"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_2099"
+          ]
+        }
+      ],
+      "taxonomyOperations": [
+        "http://edamontology.org/operation_3280",
+        "http://edamontology.org/operation_3625",
+        "http://edamontology.org/operation_2421",
+        "http://edamontology.org/operation_0306",
+        "http://edamontology.org/operation_0224"
+      ],
+      "label": "BIONDA - Biomarker Database",
+      "id": "bionda"
+    },
+    {
+      "outputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3591"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_2968"
+          ]
+        },
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3752"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_2526"
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3752"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_2526"
+          ]
+        }
+      ],
+      "taxonomyOperations": [
+        "http://edamontology.org/operation_2945"
+      ],
+      "label": "CalibraCurve",
+      "id": "calibracurve_op1"
+    },
+    {
+      "outputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_2206",
+            "http://edamontology.org/format_3765",
+            "http://edamontology.org/format_3764",
+            "http://edamontology.org/format_3475",
+            "http://edamontology.org/format_3681",
+            "http://edamontology.org/format_3247"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0945"
+          ]
+        },
+        {
+          "format_1915": [
+            "http://edamontology.org/format_2206",
+            "http://edamontology.org/format_3765",
+            "http://edamontology.org/format_3764",
+            "http://edamontology.org/format_3475",
+            "http://edamontology.org/format_3681",
+            "http://edamontology.org/format_3247"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0989"
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3713",
+            "http://edamontology.org/format_3247",
+            "http://edamontology.org/format_3475",
+            "http://edamontology.org/format_3684",
+            "http://edamontology.org/format_3711",
+            "http://edamontology.org/format_3702",
+            "http://edamontology.org/format_3681"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0943"
+          ]
+        }
+      ],
+      "taxonomyOperations": [
+        "http://edamontology.org/operation_2945"
+      ],
+      "label": "PIA - Protein Inference Algorithms",
+      "id": "pia"
+    },
+    {
+      "outputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_2330"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0857"
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3712"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0943"
+          ]
+        }
+      ],
+      "taxonomyOperations": [
+        "http://edamontology.org/operation_3631",
+        "http://edamontology.org/operation_3646",
+        "http://edamontology.org/operation_3645",
+        "http://edamontology.org/operation_3755",
+        "http://edamontology.org/operation_3649"
+      ],
+      "label": "MS Annika",
+      "id": "ms_annika"
+    },
+    {
+      "outputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3651",
+            "http://edamontology.org/format_3244"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0943"
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3654"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0943"
+          ]
+        }
+      ],
+      "taxonomyOperations": [
+        "http://edamontology.org/operation_3646",
+        "http://edamontology.org/operation_3767",
+        "http://edamontology.org/operation_3695"
+      ],
+      "label": "IDIA",
+      "id": "idia"
+    },
+    {
+      "outputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_2332"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_1277"
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_1929"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_2976"
+          ]
+        }
+      ],
+      "taxonomyOperations": [
+        "http://edamontology.org/operation_2474",
+        "http://edamontology.org/operation_2421",
+        "http://edamontology.org/operation_3672"
+      ],
+      "label": "FAS",
+      "id": "fas"
+    },
+    {
+      "outputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3682",
+            "http://edamontology.org/format_3839"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_2968"
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3682",
+            "http://edamontology.org/format_3839"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_2968"
+          ]
+        }
+      ],
+      "taxonomyOperations": [
+        "http://edamontology.org/operation_3214",
+        "http://edamontology.org/operation_3435",
+        "http://edamontology.org/operation_3627"
+      ],
+      "label": "Cardinal",
+      "id": "cardinal_op1"
+    },
+    {
+      "outputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3604",
+            "http://edamontology.org/format_3603"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_2968"
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3682",
+            "http://edamontology.org/format_3839"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_2968"
+          ]
+        }
+      ],
+      "taxonomyOperations": [
+        "http://edamontology.org/operation_0337",
+        "http://edamontology.org/operation_0531",
+        "http://edamontology.org/operation_3694"
+      ],
+      "label": "Cardinal",
+      "id": "cardinal_op2"
+    },
+    {
+      "outputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_2331",
+            "http://edamontology.org/format_3468"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_1520"
+          ]
+        },
+        {
+          "format_1915": [
+            "http://edamontology.org/format_2331",
+            "http://edamontology.org/format_3468"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_2016"
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_2330"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_2974"
+          ]
+        },
+        {
+          "format_1915": [
+            "http://edamontology.org/format_2330"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_2976"
+          ]
+        }
+      ],
+      "taxonomyOperations": [
+        "http://edamontology.org/operation_3633"
+      ],
+      "label": "SSRCalc",
+      "id": "ssrcalc"
+    },
+    {
+      "outputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3475"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0945"
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3475"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_2536"
+          ]
+        }
+      ],
+      "taxonomyOperations": [
+        "http://edamontology.org/operation_3634",
+        "http://edamontology.org/operation_3435",
+        "http://edamontology.org/operation_0335",
+        "http://edamontology.org/operation_3694",
+        "http://edamontology.org/operation_2238"
+      ],
+      "label": "directLFQ",
+      "id": "directlfq"
+    },
+    {
+      "outputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_3475"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0896"
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_1929"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_2976"
+          ]
+        }
+      ],
+      "taxonomyOperations": [
+        "http://edamontology.org/operation_0477",
+        "http://edamontology.org/operation_2421",
+        "http://edamontology.org/operation_3663",
+        "http://edamontology.org/operation_0303",
+        "http://edamontology.org/operation_0267",
+        "http://edamontology.org/operation_3501"
+      ],
+      "label": "PROST",
+      "id": "prost_ont"
+    },
+    {
+      "outputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_2330",
+            "http://edamontology.org/format_3712",
+            "http://edamontology.org/format_3654",
+            "http://edamontology.org/format_3244",
+            "http://edamontology.org/format_3651",
+            "http://edamontology.org/format_3247"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0943"
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "format_1915": [
+            "http://edamontology.org/format_2330",
+            "http://edamontology.org/format_3712",
+            "http://edamontology.org/format_3654",
+            "http://edamontology.org/format_3244",
+            "http://edamontology.org/format_3651",
+            "http://edamontology.org/format_3247"
+          ],
+          "data_0006": [
+            "http://edamontology.org/data_0943"
+          ]
+        }
+      ],
+      "taxonomyOperations": [
+        "http://edamontology.org/operation_3695",
+        "http://edamontology.org/operation_0335"
+      ],
+      "label": "msConvert",
+      "id": "msconvert"
+    }
+  ]
+}

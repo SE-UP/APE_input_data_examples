@@ -1,0 +1,94 @@
+{
+  "ontology_path": "/Volumes/Mewtwo/APE_test_cases/basic_pizza/pizzanomy.owl",
+  "ontologyPrefixIRI": "http://www.semanticweb.org/ni-be/ontologies/2025/4/pizzanomy#",
+  "toolsTaxonomyRoot": "Tool",
+  "dataDimensionsTaxonomyRoots": [
+    "Type"
+  ],
+  "propertyDimensionsTaxonomyRoots": [
+    "Attribute"
+  ],
+  "tool_annotations_path": "/Volumes/Mewtwo/APE_test_cases/basic_pizza/tool_annotation.json",
+  "strict_tool_annotations": "false",
+  "constraints_path": "/Volumes/Mewtwo/APE_test_cases/basic_pizza/constraints.json",
+  "timeout_sec": "180",
+  "solutions_dir_path": "/Volumes/Mewtwo/APE_test_cases/basic_pizza/solution/",
+  "solution_length": {
+    "min": 1,
+    "max": 8
+  },
+  "solutions": "1000",
+  "number_of_execution_scripts": "0",
+  "number_of_generated_graphs": "5",
+  "number_of_cwl_files": "1",
+  "tool_seq_repeat": "true",
+  "inputs": [
+    {
+      "Type": [
+        "Flour"
+      ]
+    },
+    {
+      "Type": [
+        "Salt"
+      ]
+    },
+    {
+      "Type": [
+        "Yeast"
+      ]
+    },
+    {
+      "Type": [
+        "Water"
+      ]
+    },
+    {
+      "Type": [
+        "Tomatoes"
+      ]
+    },
+    {
+      "Type": [
+        "Herbs"
+      ]
+    },
+    {
+      "Type": [
+        "Oil"
+      ]
+    },
+    {
+      "Type": [
+        "Cheese"
+      ]
+    },
+    {
+      "Type": [
+        "Toppings"
+      ]
+    },
+    {
+      "Type": [
+        "Toppings"
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "Type": [
+        "ReadyToBakePizza"
+      ]
+    }
+  ],
+  "states": [
+    {
+      "Attribute": [
+        "warm"
+      ]
+    }
+  ],
+  "debug_mode": "true",
+  "use_workflow_input": "one",
+  "use_all_generated_data": "one"
+}

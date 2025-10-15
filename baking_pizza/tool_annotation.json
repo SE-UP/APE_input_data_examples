@@ -1,0 +1,484 @@
+{
+  "functions": [
+    {
+      "label": "mix_dry_ingredients",
+      "id": "mix_dry_ingredients",
+      "taxonomyOperations": [
+        "mix_dry_ingredients"
+      ],
+      "inputs": [
+        {
+          "Type": [
+            "Flour"
+          ]
+        },
+        {
+          "Type": [
+            "Salt"
+          ]
+        },
+        {
+          "Type": [
+            "Yeast"
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "Type": [
+            "DryMix"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "add_water_and_knead",
+      "id": "add_water_and_knead",
+      "taxonomyOperations": [
+        "add_water_and_knead"
+      ],
+      "inputs": [
+        {
+          "Type": [
+            "DryMix"
+          ]
+        },
+        {
+          "Type": [
+            "Water"
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "Type": [
+            "KneadedDough"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "let_dough_rise",
+      "id": "let_dough_rise",
+      "taxonomyOperations": [
+        "let_dough_rise"
+      ],
+      "inputs": [
+        {
+          "Type": [
+            "KneadedDough"
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "Type": [
+            "RisenDough"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "roll_dough",
+      "id": "roll_dough",
+      "taxonomyOperations": [
+        "roll_dough"
+      ],
+      "inputs": [
+        {
+          "Type": [
+            "RisenDough"
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "Type": [
+            "PizzaBase"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "prepare_sauce",
+      "id": "prepare_sauce",
+      "taxonomyOperations": [
+        "prepare_sauce"
+      ],
+      "inputs": [
+        {
+          "Type": [
+            "Tomatoes"
+          ]
+        },
+        {
+          "Type": [
+            "Herbs"
+          ]
+        },
+        {
+          "Type": [
+            "Oil"
+          ]
+        },
+        {
+          "Type": [
+            "Water"
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "Type": [
+            "TomatoSauce"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "add_sauce",
+      "id": "add_sauce",
+      "taxonomyOperations": [
+        "add_sauce"
+      ],
+      "inputs": [
+        {
+          "Type": [
+            "PizzaBase"
+          ]
+        },
+        {
+          "Type": [
+            "TomatoSauce"
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "Type": [
+            "SaucedPizzaBase"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "add_cheese",
+      "id": "add_cheese",
+      "taxonomyOperations": [
+        "add_cheese"
+      ],
+      "inputs": [
+        {
+          "Type": [
+            "SaucedPizzaBase"
+          ]
+        },
+        {
+          "Type": [
+            "Cheese"
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "Type": [
+            "CheesedPizza"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "add_toppings",
+      "id": "add_toppings",
+      "taxonomyOperations": [
+        "add_toppings"
+      ],
+      "inputs": [
+        {
+          "Type": [
+            "CheesedPizza"
+          ]
+        },
+        {
+          "Type": [
+            "Toppings"
+          ]
+        },
+        {
+          "Type": [
+            "Toppings"
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "Type": [
+            "ReadyToBakePizza"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "preheat_oven",
+      "id": "preheat_oven",
+      "taxonomyOperations": [
+        "preheat_oven"
+      ],
+      "inputs": [
+        {
+          "Type": [
+            "Oven_cold"
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "Type": [
+            "PreHeatedOven"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "insert_pizza_in_oven",
+      "id": "insert_pizza_in_oven",
+      "taxonomyOperations": [
+        "insert_pizza_in_oven"
+      ],
+      "inputs": [
+        {
+          "Type": [
+            "ReadyToBakePizza"
+          ]
+        },
+        {
+          "Type": [
+            "PreHeatedOven"
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "Type": [
+            "InsertedPizza"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "bake_pizza",
+      "id": "bake_pizza",
+      "taxonomyOperations": [
+        "bake_pizza"
+      ],
+      "inputs": [
+        {
+          "Type": [
+            "InsertedPizza"
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "Type": [
+            "BakedPizza"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "takeout_pizza",
+      "id": "takeout_pizza",
+      "taxonomyOperations": [
+        "takeout_pizza"
+      ],
+      "inputs": [
+        {
+          "Type": [
+            "BakedPizza"
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "Type": [
+            "ReadyPizza"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "slice_pizza",
+      "id": "slice_pizza",
+      "taxonomyOperations": [
+        "slice_pizza"
+      ],
+      "inputs": [
+        {
+          "Type": [
+            "ReadyPizza"
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "Type": [
+            "SlicedPizza"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "serve_pizza",
+      "id": "serve_pizza",
+      "taxonomyOperations": [
+        "serve_pizza"
+      ],
+      "inputs": [
+        {
+          "Type": [
+            "SlicedPizza"
+          ]
+        },
+        {
+          "Type": [
+            "Plates"
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "Type": [
+            "ServedPizza"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "eat_1",
+      "id": "eat_1",
+      "taxonomyOperations": [
+        "eat_1"
+      ],
+      "inputs": [
+        {
+          "Type": [
+            "ServedPizza"
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "Type": [
+            "EatenPizza_1"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "eat_2",
+      "id": "eat_2",
+      "taxonomyOperations": [
+        "eat_2"
+      ],
+      "inputs": [
+        {
+          "Type": [
+            "EatenPizza_1"
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "Type": [
+            "EatenPizza_2"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "eat_3",
+      "id": "eat_3",
+      "taxonomyOperations": [
+        "eat_3"
+      ],
+      "inputs": [
+        {
+          "Type": [
+            "EatenPizza_2"
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "Type": [
+            "EatenPizza_3"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "eat_4",
+      "id": "eat_4",
+      "taxonomyOperations": [
+        "eat_4"
+      ],
+      "inputs": [
+        {
+          "Type": [
+            "EatenPizza_3"
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "Type": [
+            "EatenPizza_4"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "eat_5",
+      "id": "eat_5",
+      "taxonomyOperations": [
+        "eat_5"
+      ],
+      "inputs": [
+        {
+          "Type": [
+            "EatenPizza_4"
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "Type": [
+            "EatenPizza_5"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "eat_6",
+      "id": "eat_6",
+      "taxonomyOperations": [
+        "eat_6"
+      ],
+      "inputs": [
+        {
+          "Type": [
+            "EatenPizza_5"
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "Type": [
+            "EatenPizza_6"
+          ]
+        }
+      ]
+    }
+  ]
+}
